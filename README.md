@@ -1,6 +1,6 @@
 <div align="center">
 
-# Swarit Indic Talk <img src="https://img.shields.io/badge/Rebuild-B23A48?style=for-the-badge" alt="Rebuild" height="34" align="center">
+# Swarit Indic Talk <img src="https://img.shields.io/badge/Rebuild-B23A48?style=for-the-badge" alt="Rebuild" height="34" align="top">
 
 ### Rebuilding a weights-only multilingual voice assistant into a working, tested system
 
