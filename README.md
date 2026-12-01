@@ -1,6 +1,6 @@
 <div align="center">
 
-# Swarit Indic Talk
+# Swarit Indic Talk <img src="https://img.shields.io/badge/Rebuild-B23A48?style=for-the-badge" alt="Rebuild" height="34" align="center">
 
 ### Rebuilding a weights-only multilingual voice assistant into a working, tested system
 
@@ -197,7 +197,7 @@ report/
 1. **Run the fetch notebook first.** Run `swarit-01-fetch-weights` on Kaggle. Later notebooks read the weights from its output as a kernel source.
 2. **Rebuild a notebook after editing a library or test script.** Run from the repository root:
    ```
-   python3 make_nb.py notebooks/05_demo/swarit-05-demo.ipynb "Swarit Indic Talk demo" "Full voice assistant demo" \
+   python3 make_nb.py notebooks/05_demo/swarit-05-demo.ipynb "Swarit Indic Talk rebuild demo" "Full voice assistant demo" \
        lib/env_check.py @lib/swarit_vocab.py @lib/speech_server.py @lib/swarit_gemma.py @lib/swarit_detector.py \
        -- notebooks/05_demo/test_part.py
    ```
