@@ -1,15 +1,38 @@
-# Swarit Indic Talk: Rebuilding a Weights-Only Release
+<div align="center">
 
-This repository reconstructs the missing pieces of **Swarit Indic Talk** and runs it as a working, tested voice assistant on free Kaggle GPUs. Swarit Indic Talk is a speech-in, speech-out assistant for 12 languages: Assamese, Bengali, English, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil and Telugu.
+# Swarit Indic Talk
 
-The model was published at [`VectorNotion/swarit-indic-talk`](https://huggingface.co/VectorNotion/swarit-indic-talk) as a single 14.3 GB weights file. The release left out:
+### Rebuilding a weights-only multilingual voice assistant into a working, tested system
 
-- inference code;
-- tokenizers;
-- runtime configuration;
-- documentation of its custom compressed formats.
+[![Report](https://img.shields.io/badge/Report-PDF-B23A48?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](report/Swarit_Indic_Talk_Report.pdf)
+[![Kaggle Demo](https://img.shields.io/badge/Kaggle-Demo_Notebook-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/jyothiradithyalingam/swarit-05-demo)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Model-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/VectorNotion/swarit-indic-talk)
 
-As released, the model cannot be run.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-4.57_%7C_5.x-FF9D00?style=flat-square)
+![Gradio](https://img.shields.io/badge/Gradio-6-F97316?style=flat-square&logo=gradio&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-12-2E7D32?style=flat-square)
+![Hardware](https://img.shields.io/badge/GPU-2_x_NVIDIA_T4-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Working_demo%2C_tested-2E7D32?style=flat-square)
+
+**Assamese · Bengali · English · Gujarati · Hindi · Kannada · Malayalam · Marathi · Odia · Punjabi · Tamil · Telugu**
+
+| Real-speech CER | Indic CER after recovery | Time per spoken turn | Languages end to end |
+|:---:|:---:|:---:|:---:|
+| **0.03 – 0.11** | **1.32 → 0.19** | **~16 s** | **12 / 12** |
+
+[Overview](#overview) · [Method](#method) · [Results](#results) · [Kaggle notebooks](#kaggle-notebooks) · [Reproducing](#reproducing) · [Limitations](#limitations)
+
+</div>
+
+---
+
+## Overview
+
+Swarit Indic Talk is a speech-in, speech-out assistant for 12 languages. It was published at [`VectorNotion/swarit-indic-talk`](https://huggingface.co/VectorNotion/swarit-indic-talk) as a single 14.3 GB weights file, with no inference code, no tokenizers, no runtime configuration and no documentation of its custom compressed formats. As released, the model cannot be run.
+
+This repository reconstructs every missing piece and runs the system as a working, tested voice assistant on free Kaggle GPUs. The full write-up is in the [project report](report/Swarit_Indic_Talk_Report.pdf).
 
 ## Abstract
 
@@ -165,6 +188,8 @@ make_nb.py              builds a Kaggle notebook from lib files and a test scrip
 notebooks/
   <step>/               Kaggle script or notebook, test script, kernel-metadata.json
   <step>/results/       measured outputs (JSON) from the Kaggle run
+report/
+  Swarit_Indic_Talk_Report.pdf   project report (5 pages)
 ```
 
 ## Reproducing
