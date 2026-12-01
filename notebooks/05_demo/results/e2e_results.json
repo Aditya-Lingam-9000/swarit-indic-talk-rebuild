@@ -1,0 +1,666 @@
+{
+ "tts_speed": {
+  "hf_generate": [
+   {
+    "rtf": 2.992,
+    "cer": 0.13,
+    "audio_s": 5.44
+   },
+   {
+    "rtf": 2.265,
+    "cer": 0.413,
+    "audio_s": 5.52
+   }
+  ],
+  "fast": [
+   {
+    "rtf": 2.104,
+    "cer": 0.13,
+    "audio_s": 5.44
+   },
+   {
+    "rtf": 2.087,
+    "cer": 0.413,
+    "audio_s": 5.52
+   }
+  ]
+ },
+ "turns": [
+  {
+   "lang": "hi",
+   "user_text": "नमस्ते, मुझे कल सुबह डॉक्टर का अपॉइंटमेंट चाहिए।",
+   "transcript": "नमस्ते मोएकलक सुबड़का ओपन चाहिए",
+   "transcript_cer": 0.487,
+   "asr_lang": "hi",
+   "detector": {
+    "lang": "mr",
+    "lang_prob": 0.506,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.996,
+    "policy": [
+     0.15,
+     0.096,
+     0.128,
+     0.009,
+     0.034,
+     0.038,
+     0.008,
+     0.012,
+     0.525
+    ]
+   },
+   "used_lang": "hi",
+   "reply": "मैं आपकी मदद कर सकता हूँ। आपको किस तरह की बुकिंग चाहिए?",
+   "reply_roundtrip_cer": 0.19,
+   "reply_audio_s": 4.23,
+   "timings": {
+    "detector": 0.37,
+    "asr": 0.78,
+    "llm": 2.95,
+    "tts": 8.72,
+    "total": 12.83
+   }
+  },
+  {
+   "lang": "ta",
+   "user_text": "வணக்கம், நாளை காலை மருத்துவரை பார்க்க நேரம் கிடைக்குமா?",
+   "transcript": "வெணக்க்மம் நாளைுக்க காலையை முறது்துவை பார்க்கினினகருக்க்காமா",
+   "transcript_cer": 0.489,
+   "asr_lang": "ta",
+   "detector": {
+    "lang": "ta",
+    "lang_prob": 0.651,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.544,
+    "policy": [
+     0.002,
+     0.023,
+     0.926,
+     0.0,
+     0.018,
+     0.005,
+     0.001,
+     0.0,
+     0.025
+    ]
+   },
+   "used_lang": "ta",
+   "reply": "உங்கள் சந்திப்பு விவரங்களைப் பார்க்க எனக்கு உங்கள் பெயர் தேவை. நீங்கள் யார்?",
+   "reply_roundtrip_cer": 0.292,
+   "reply_audio_s": 5.34,
+   "timings": {
+    "detector": 0.08,
+    "asr": 1.11,
+    "llm": 2.64,
+    "tts": 10.95,
+    "total": 14.78
+   }
+  },
+  {
+   "lang": "te",
+   "user_text": "నమస్కారం, నాకు రేపు బ్యాంక్ ఖాతా తెరవాలి, ఏ పత్రాలు కావాలి?",
+   "transcript": "మంస్కారం నాేర పూంపంకత తెరవాలి ఏ పతరాలు కావాలి",
+   "transcript_cer": 0.312,
+   "asr_lang": "te",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.664,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.5,
+    "policy": [
+     0.045,
+     0.119,
+     0.162,
+     0.005,
+     0.019,
+     0.041,
+     0.007,
+     0.015,
+     0.588
+    ]
+   },
+   "used_lang": "te",
+   "reply": "మీకు సహాయం చేయడానికి నేను ఇక్కడ ఉన్నాను. మీరు ఏమి తెరవాలనుకుంటున్నారు?",
+   "reply_roundtrip_cer": 0.383,
+   "reply_audio_s": 5.66,
+   "timings": {
+    "detector": 0.11,
+    "asr": 1.14,
+    "llm": 3.47,
+    "tts": 11.26,
+    "total": 15.98
+   }
+  },
+  {
+   "lang": "bn",
+   "user_text": "নমস্কার, আমার অর্ডার এখনও আসেনি, কী করব?",
+   "transcript": "নসমার্ক আমার আড়াই এখনো এজ নি কি গবর",
+   "transcript_cer": 0.581,
+   "asr_lang": "bn",
+   "detector": {
+    "lang": "mr",
+    "lang_prob": 0.419,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.022,
+    "policy": [
+     0.131,
+     0.041,
+     0.236,
+     0.008,
+     0.054,
+     0.065,
+     0.008,
+     0.009,
+     0.449
+    ]
+   },
+   "used_lang": "bn",
+   "reply": "আপনার প্রশ্নটি পরিষ্কার নয়। আপনি কী জানতে চাইছেন তা বলুন।",
+   "reply_roundtrip_cer": 0.617,
+   "reply_audio_s": 4.31,
+   "timings": {
+    "detector": 0.08,
+    "asr": 0.91,
+    "llm": 2.66,
+    "tts": 8.78,
+    "total": 12.43
+   }
+  },
+  {
+   "lang": "mr",
+   "user_text": "नमस्कार, मला उद्या सकाळी डॉक्टरांची भेट हवी आहे.",
+   "transcript": "नमस्कार मला उद्या सकाळी डॉक्टरांची भेट हेवी आहे",
+   "transcript_cer": 0.026,
+   "asr_lang": "mr",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.592,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.967,
+    "policy": [
+     0.04,
+     0.03,
+     0.166,
+     0.004,
+     0.016,
+     0.253,
+     0.002,
+     0.008,
+     0.481
+    ]
+   },
+   "used_lang": "mr",
+   "reply": "मी तुमच्यासाठी आठवण ठेवू शकतो. तुम्हाला कोणत्या वेळेची आठवण ठेवायची आहे?",
+   "reply_roundtrip_cer": 0.3,
+   "reply_audio_s": 7.98,
+   "timings": {
+    "detector": 0.11,
+    "asr": 0.82,
+    "llm": 3.85,
+    "tts": 16.36,
+    "total": 21.14
+   }
+  },
+  {
+   "lang": "kn",
+   "user_text": "ನಮಸ್ಕಾರ, ನನ್ನ ಆರ್ಡರ್ ಯಾವಾಗ ಬರುತ್ತದೆ?",
+   "transcript": "ಮನ್ಸ್ಸ್ಕಾರ ನನ್ನ ಆರ್ಡ್ರ್ ಯಾವಾಗ ಬರುತ್ತೆ",
+   "transcript_cer": 0.2,
+   "asr_lang": "kn",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.838,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.716,
+    "policy": [
+     0.009,
+     0.022,
+     0.638,
+     0.001,
+     0.155,
+     0.006,
+     0.001,
+     0.001,
+     0.168
+    ]
+   },
+   "used_lang": "kn",
+   "reply": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಆರ್ಡರ್ ಸಂಖ್ಯೆ ಹೇಳಿ ನಾನು ಅದನ್ನು ಪರಿಶೀಲಿಸುತ್ತೇನೆ.",
+   "reply_roundtrip_cer": 0.556,
+   "reply_audio_s": 5.11,
+   "timings": {
+    "detector": 0.08,
+    "asr": 0.82,
+    "llm": 3.49,
+    "tts": 10.59,
+    "total": 14.98
+   }
+  },
+  {
+   "lang": "ml",
+   "user_text": "നമസ്കാരം, നാളെ രാവിലെ ഡോക്ടറെ കാണാൻ സമയം കിട്ടുമോ?",
+   "transcript": "നമസമ്കാരം നാളെരെ ഡോക്ടറെ കാണാൻ സമയം കിടുമോ",
+   "transcript_cer": 0.167,
+   "asr_lang": "ml",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.999,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.702,
+    "policy": [
+     0.019,
+     0.104,
+     0.491,
+     0.01,
+     0.045,
+     0.13,
+     0.008,
+     0.005,
+     0.188
+    ]
+   },
+   "used_lang": "ml",
+   "reply": "ഞാൻ നിങ്ങളുടെ ഡോക്ടർ അപ്പോയിന്റ്മെന്റ് പരിശോധിക്കാം. നിങ്ങൾക്ക് തീയതിയും സമയവും നൽകുക.",
+   "reply_roundtrip_cer": 0.237,
+   "reply_audio_s": 6.46,
+   "timings": {
+    "detector": 0.09,
+    "asr": 1.01,
+    "llm": 4.57,
+    "tts": 13.06,
+    "total": 18.72
+   }
+  },
+  {
+   "lang": "gu",
+   "user_text": "નમસ્તે, મારો ઓર્ડર હજુ સુધી આવ્યો નથી.",
+   "transcript": "ધનમાસ્તે મારો ઓડર હજુ સૂવેનીની હતી",
+   "transcript_cer": 0.467,
+   "asr_lang": "gu",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.895,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.991,
+    "policy": [
+     0.294,
+     0.088,
+     0.147,
+     0.003,
+     0.18,
+     0.004,
+     0.007,
+     0.008,
+     0.271
+    ]
+   },
+   "used_lang": "gu",
+   "reply": "હું તમારા ઓર્ડરની સ્થિતિ તપાસી શકું છું. કૃપા કરીને ઓર્ડર નંબર આપો.",
+   "reply_roundtrip_cer": 0.407,
+   "reply_audio_s": 4.54,
+   "timings": {
+    "detector": 0.06,
+    "asr": 1.04,
+    "llm": 4.47,
+    "tts": 9.04,
+    "total": 14.61
+   }
+  },
+  {
+   "lang": "pa",
+   "user_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਮੈਨੂੰ ਕੱਲ੍ਹ ਸਵੇਰੇ ਡਾਕਟਰ ਨੂੰ ਮਿਲਣਾ ਹੈ।",
+   "transcript": "सतश्री आगल महिन्यू कॉल हे दे डाकर्टरंन मिलना आहे",
+   "transcript_cer": 1.0,
+   "asr_lang": "mr",
+   "detector": {
+    "lang": "pa",
+    "lang_prob": 0.812,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.703,
+    "policy": [
+     0.022,
+     0.176,
+     0.366,
+     0.013,
+     0.03,
+     0.247,
+     0.004,
+     0.003,
+     0.138
+    ]
+   },
+   "used_lang": "mr",
+   "reply": "मी तुमच्यासाठी अपॉइंटमेंट सेट करू शकतो. तुम्हाला कोणत्या तारखेची गरज आहे?",
+   "reply_roundtrip_cer": 0.197,
+   "reply_audio_s": 7.42,
+   "timings": {
+    "detector": 0.1,
+    "asr": 1.0,
+    "llm": 3.34,
+    "tts": 15.23,
+    "total": 19.67
+   }
+  },
+  {
+   "lang": "or",
+   "user_text": "ନମସ୍କାର, ମୋର ଅର୍ଡର ଏପର୍ଯ୍ୟନ୍ତ ଆସିନାହିଁ।",
+   "transcript": "ନନମମ୍ସକକରାର ମୋର ଅ୍ରଡ଼୍ର କରତ୍ନୁ ବାହାହିରିର ଜତ୍ନୁ ଆସିନାନହିଁ",
+   "transcript_cer": 0.848,
+   "asr_lang": "or",
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.874,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.537,
+    "policy": [
+     0.032,
+     0.099,
+     0.262,
+     0.004,
+     0.026,
+     0.122,
+     0.005,
+     0.006,
+     0.443
+    ]
+   },
+   "used_lang": "or",
+   "reply": "ମୁଁ ଅନୁରୋଧ କରୁଛି ଆପଣଙ୍କ ଅର୍ଡର ବିବରଣୀ ଦିଅନ୍ତୁ। ମୁଁ ବାହାହିରିକୁ ଯତ୍ନ ନେବି।",
+   "reply_roundtrip_cer": 0.695,
+   "reply_audio_s": 7.34,
+   "timings": {
+    "detector": 0.11,
+    "asr": 1.78,
+    "llm": 8.87,
+    "tts": 14.95,
+    "total": 25.71
+   }
+  },
+  {
+   "lang": "as",
+   "user_text": "নমস্কাৰ, মোৰ অৰ্ডাৰটো এতিয়াও অহা নাই।",
+   "transcript": "মনস্কারার মোড়র আর্যট টিপাবি সঙ্গে ಹೀ",
+   "transcript_cer": 0.839,
+   "asr_lang": "bn",
+   "detector": {
+    "lang": "bn",
+    "lang_prob": 0.769,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.629,
+    "policy": [
+     0.061,
+     0.154,
+     0.377,
+     0.025,
+     0.096,
+     0.113,
+     0.009,
+     0.012,
+     0.153
+    ]
+   },
+   "used_lang": "bn",
+   "reply": "আমি আপনাকে সাহায্য করতে প্রস্তুত। আপনার কী প্রয়োজন?",
+   "reply_roundtrip_cer": 0.93,
+   "reply_audio_s": 3.59,
+   "timings": {
+    "detector": 0.08,
+    "asr": 0.95,
+    "llm": 1.97,
+    "tts": 7.4,
+    "total": 10.41
+   }
+  },
+  {
+   "lang": "en",
+   "user_text": "Hi, I want to check the status of my order.",
+   "transcript": "హాయయ్ ఐ వంట్ టు చెక్ ద స్టేటస్ ఆఫ్ మై ఆర్డ్ర్",
+   "transcript_cer": 1.125,
+   "asr_lang": "te",
+   "detector": {
+    "lang": "en",
+    "lang_prob": 1.0,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.998,
+    "policy": [
+     0.054,
+     0.272,
+     0.026,
+     0.228,
+     0.108,
+     0.018,
+     0.015,
+     0.142,
+     0.137
+    ]
+   },
+   "used_lang": "te",
+   "reply": "మీ ఆర్డర్ వివరాలను చెప్పండి నేను తనిఖీ చేస్తాను.",
+   "reply_roundtrip_cer": 0.268,
+   "reply_audio_s": 3.75,
+   "timings": {
+    "detector": 0.08,
+    "asr": 1.22,
+    "llm": 2.96,
+    "tts": 7.6,
+    "total": 11.86
+   }
+  }
+ ],
+ "conversation": [
+  {
+   "user": "नमस्ते, मुझे कल डॉक्टर से मिलना है।",
+   "transcript": "नमस्ते मुजे कलोडॉकामील नाही आहे",
+   "reply": "मी मदत करू शकतो. तुम्हाला काय समस्या येत आहे?",
+   "timings": {
+    "detector": 0.08,
+    "asr": 0.72,
+    "llm": 2.17,
+    "tts": 9.03,
+    "total": 12.0
+   }
+  },
+  {
+   "user": "सुबह दस बजे ठीक रहेगा।",
+   "transcript": "सुबह दस बजे आधिक रहे",
+   "reply": "मी आता तुमच्यासाठी उपलब्ध आहे. तुम्हाला काय मदत पाहिजे?",
+   "timings": {
+    "detector": 0.06,
+    "asr": 0.53,
+    "llm": 2.31,
+    "tts": 7.53,
+    "total": 10.42
+   }
+  },
+  {
+   "user": "मेरा नाम राहुल शर्मा है।",
+   "transcript": "मेरा नाम राहुल शर्मा है",
+   "reply": "नमस्ते राहुल शर्मा. मी तुमच्यासाठी काय करू शकतो?",
+   "timings": {
+    "detector": 0.06,
+    "asr": 0.48,
+    "llm": 2.13,
+    "tts": 7.11,
+    "total": 9.78
+   }
+  }
+ ],
+ "real_speech": [
+  {
+   "lang": "hi",
+   "ref": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआं दिखाया गया है",
+   "transcript": "टेलिविज़न रिपोर्टों में प्लांट से निकलने लावला सफेद दुआ दिखाया गया है",
+   "cer": 0.105,
+   "detector": {
+    "lang": "pa",
+    "lang_prob": 0.927,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.996,
+    "policy": [
+     0.007,
+     0.271,
+     0.182,
+     0.145,
+     0.006,
+     0.208,
+     0.14,
+     0.023,
+     0.018
+    ]
+   },
+   "asr_lang": "hi",
+   "reply": "क्या आप उस सफेद धुएं के बारे में और जानकारी दे सकते हैं? वह किस प्लांट से था?",
+   "timings": {
+    "detector": 0.11,
+    "asr": 1.04,
+    "llm": 3.88,
+    "tts": 11.39,
+    "total": 16.42
+   }
+  },
+  {
+   "lang": "ta",
+   "ref": "முக்கியமான மேடைகளில் இசை நிகழ்ச்சி முடிந்திருந்தாலும் விழாவின் சில பிரிவுகள் இரவு இசைப்பதைத் தொடரும்",
+   "transcript": "கும்க்கியமான மேடைகளில் இசை நிகழ்ச்சி முடிந்திருந்தாலும் விழாவின் சில பிரிவுகள் இரவு இசைப்பதைத் தொடரும்",
+   "cer": 0.033,
+   "detector": {
+    "lang": "ta",
+    "lang_prob": 0.991,
+    "speech_prob": 0.965,
+    "turn_complete_prob": 0.344,
+    "policy": [
+     0.011,
+     0.008,
+     0.644,
+     0.015,
+     0.006,
+     0.2,
+     0.002,
+     0.001,
+     0.114
+    ]
+   },
+   "asr_lang": "ta",
+   "reply": "இரவு இசை நிகழ்ச்சிகள் தொடரும். உங்களுக்கு வேறு கேள்விகள் உள்ளதா?",
+   "timings": {
+    "detector": 0.3,
+    "asr": 1.44,
+    "llm": 3.02,
+    "tts": 8.61,
+    "total": 13.37
+   }
+  },
+  {
+   "lang": "te",
+   "ref": "ఈ దృశ్యాలు పిరమిడ్లపై ప్రదర్శించబడతాయి మరియు వేరే పిరమిడ్లను వెలిగించబడ్డాయి",
+   "transcript": "ఈ దృశ్యాలు పిరమిడ్లపై ప్రదర్శచించింబడతాయి మరియు1 వేేర పిరమిడ్లను వెలిగించబడ్డాయి",
+   "cer": 0.087,
+   "detector": {
+    "lang": "kn",
+    "lang_prob": 0.998,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 0.983,
+    "policy": [
+     0.004,
+     0.008,
+     0.841,
+     0.0,
+     0.005,
+     0.092,
+     0.001,
+     0.003,
+     0.046
+    ]
+   },
+   "asr_lang": "te",
+   "reply": "మీకు మరింత వివరణ కావాలంటే నాకు చెప్పండి. మీరు ఏమి తెలుసుకోవాలనుకుంటున్నారు?",
+   "timings": {
+    "detector": 0.13,
+    "asr": 1.8,
+    "llm": 3.51,
+    "tts": 11.71,
+    "total": 17.14
+   }
+  },
+  {
+   "lang": "bn",
+   "ref": "দুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বলে",
+   "transcript": "ুদুটি পয়েন্টেরের মাঝেমাঝে দুজন ড্রাইভার এবং তাদের জানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বেলে",
+   "cer": 0.099,
+   "detector": {
+    "lang": "bn",
+    "lang_prob": 1.0,
+    "speech_prob": 0.999,
+    "turn_complete_prob": 1.0,
+    "policy": [
+     0.003,
+     0.001,
+     0.017,
+     0.001,
+     0.001,
+     0.804,
+     0.0,
+     0.017,
+     0.157
+    ]
+   },
+   "asr_lang": "bn",
+   "reply": "ট্রাফিক ফ্লো বলতে দুটি পয়েন্টের মধ্যে চলাচল এবং যোগাযোগ বোঝায়। এটি গতিশীলতা এবং যোগাযোগের প্রবাহকে বোঝায়।",
+   "timings": {
+    "detector": 0.23,
+    "asr": 1.63,
+    "llm": 4.79,
+    "tts": 16.17,
+    "total": 22.82
+   }
+  },
+  {
+   "lang": "en",
+   "ref": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+   "transcript": "The cabbage juice changes color depending on how acidic basic alkaline the chemical is",
+   "cer": 0.027,
+   "detector": {
+    "lang": "en",
+    "lang_prob": 1.0,
+    "speech_prob": 1.0,
+    "turn_complete_prob": 1.0,
+    "policy": [
+     0.03,
+     0.557,
+     0.034,
+     0.255,
+     0.01,
+     0.054,
+     0.022,
+     0.028,
+     0.01
+    ]
+   },
+   "asr_lang": "en",
+   "reply": "That is a litmus test. The color change indicates acidity or alkalinity.",
+   "timings": {
+    "detector": 0.13,
+    "asr": 0.97,
+    "llm": 2.64,
+    "tts": 10.94,
+    "total": 14.68
+   }
+  }
+ ],
+ "summary": {
+  "turns_ok": "12/12",
+  "lang_correct_asr": "9/12",
+  "lang_correct_detector": "4/12",
+  "mean_transcript_cer": 0.545,
+  "mean_reply_roundtrip_cer": 0.423,
+  "mean_timings": {
+   "detector": 0.11,
+   "asr": 1.05,
+   "llm": 3.77,
+   "tts": 11.16,
+   "total": 16.09
+  },
+  "mean_reply_audio_s": 5.48,
+  "fast_tts": true
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "jyothiradithyalingam/swarit-05-demo",
+ "title": "swarit-05-demo",
+ "code_file": "swarit-05-demo.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "jyothiradithyalingam/swarit-01-fetch-weights",
+  "jyothiradithyalingam/swarit-03c-vocab-v2",
+  "jyothiradithyalingam/swarit-03d-vocab-v3"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "jyothiradithyalingam/swarit-03c-vocab-v2",
+ "title": "swarit-03c-vocab-v2",
+ "code_file": "swarit-03c-vocab-v2.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "jyothiradithyalingam/swarit-01-fetch-weights"
+ ]
+}

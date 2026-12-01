@@ -1,0 +1,15 @@
+{
+ "id": "jyothiradithyalingam/swarit-02b-gemma-tune",
+ "title": "swarit-02b-gemma-tune",
+ "code_file": "swarit-02b-gemma-tune.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [
+  "jyothiradithyalingam/swarit-01-fetch-weights"
+ ]
+}

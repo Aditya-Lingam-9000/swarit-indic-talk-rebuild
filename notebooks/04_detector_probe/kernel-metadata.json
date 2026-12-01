@@ -1,0 +1,13 @@
+{
+  "id": "jyothiradithyalingam/swarit-04-detector-probe",
+  "title": "swarit-04-detector-probe",
+  "code_file": "probe_detector.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["jyothiradithyalingam/swarit-01-fetch-weights"]
+}

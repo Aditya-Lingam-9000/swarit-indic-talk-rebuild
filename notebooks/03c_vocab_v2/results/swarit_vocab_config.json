@@ -1,0 +1,17 @@
+{
+ "asr_decoder": "v2",
+ "tts_encoding": "ext_c90",
+ "tts_lang_ids": {
+  "as": "id3078",
+  "bn": "id3075",
+  "gu": "id3079",
+  "hi": "id3073",
+  "kn": "id3081",
+  "ml": "id3077",
+  "mr": "id3082",
+  "or": "id3076",
+  "pa": "id3080",
+  "ta": "id3072",
+  "te": "id3074"
+ }
+}

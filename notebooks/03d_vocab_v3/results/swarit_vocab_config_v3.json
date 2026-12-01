@@ -1,0 +1,22 @@
+{
+ "asr_decoder": "v3",
+ "tts_avg": {
+  "base": 0.977181818181818,
+  "ext2_c90": 0.5707272727272727,
+  "ext3": 0.5336363636363637,
+  "ext3_c90": 0.5495454545454544
+ },
+ "tts_best_per_lang": {
+  "as": "ext2_c90",
+  "bn": "ext3",
+  "gu": "ext3",
+  "hi": "ext3",
+  "kn": "ext2_c90",
+  "ml": "ext3_c90",
+  "mr": "base",
+  "or": "ext3",
+  "pa": "ext3",
+  "ta": "ext2_c90",
+  "te": "ext2_c90"
+ }
+}

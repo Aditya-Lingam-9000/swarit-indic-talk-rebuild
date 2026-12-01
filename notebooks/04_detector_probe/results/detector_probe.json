@@ -1,0 +1,314 @@
+{
+ "dequant": {
+  "corr": 0.993966355919838,
+  "order": "lohi",
+  "layout": "row",
+  "signed": "off8"
+ },
+ "language": {
+  "gelu/mean": {
+   "perm_acc": 0.858,
+   "identity_acc(alphabetical)": 0.858,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "gelu/frames_mean": {
+   "perm_acc": 0.858,
+   "identity_acc(alphabetical)": 0.858,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "relu/mean": {
+   "perm_acc": 0.858,
+   "identity_acc(alphabetical)": 0.858,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "relu/frames_mean": {
+   "perm_acc": 0.867,
+   "identity_acc(alphabetical)": 0.867,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "tanh/mean": {
+   "perm_acc": 0.758,
+   "identity_acc(alphabetical)": 0.758,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "tanh/frames_mean": {
+   "perm_acc": 0.858,
+   "identity_acc(alphabetical)": 0.858,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "none/mean": {
+   "perm_acc": 0.85,
+   "identity_acc(alphabetical)": 0.85,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  },
+  "none/frames_mean": {
+   "perm_acc": 0.85,
+   "identity_acc(alphabetical)": 0.85,
+   "mapping": {
+    "as_in": 0,
+    "bn_in": 1,
+    "en_us": 2,
+    "gu_in": 3,
+    "hi_in": 4,
+    "kn_in": 5,
+    "ml_in": 6,
+    "mr_in": 7,
+    "or_in": 8,
+    "pa_in": 9,
+    "ta_in": 10,
+    "te_in": 11
+   }
+  }
+ },
+ "vad": {
+  "gelu": {
+   "speech_mean_probs": [
+    0.21616800129413605,
+    0.7838320136070251
+   ],
+   "silence_mean_probs": [
+    0.9720730185508728,
+    0.02792704477906227
+   ]
+  },
+  "relu": {
+   "speech_mean_probs": [
+    0.21069468557834625,
+    0.7893053293228149
+   ],
+   "silence_mean_probs": [
+    0.9706304669380188,
+    0.02936958149075508
+   ]
+  },
+  "tanh": {
+   "speech_mean_probs": [
+    0.24563588201999664,
+    0.7543641328811646
+   ],
+   "silence_mean_probs": [
+    0.9685970544815063,
+    0.03140316903591156
+   ]
+  },
+  "none": {
+   "speech_mean_probs": [
+    0.24024809896945953,
+    0.7597519755363464
+   ],
+   "silence_mean_probs": [
+    0.9735702872276306,
+    0.02642969600856304
+   ]
+  }
+ },
+ "turn": {
+  "gelu/last": {
+   "complete_mean": [
+    0.17,
+    0.83
+   ],
+   "cut_mean": [
+    0.742,
+    0.258
+   ]
+  },
+  "gelu/mean": {
+   "complete_mean": [
+    0.724,
+    0.276
+   ],
+   "cut_mean": [
+    0.76,
+    0.24
+   ]
+  },
+  "relu/last": {
+   "complete_mean": [
+    0.174,
+    0.826
+   ],
+   "cut_mean": [
+    0.736,
+    0.264
+   ]
+  },
+  "relu/mean": {
+   "complete_mean": [
+    0.724,
+    0.276
+   ],
+   "cut_mean": [
+    0.758,
+    0.242
+   ]
+  },
+  "tanh/last": {
+   "complete_mean": [
+    0.3,
+    0.7
+   ],
+   "cut_mean": [
+    0.706,
+    0.294
+   ]
+  },
+  "tanh/mean": {
+   "complete_mean": [
+    0.683,
+    0.317
+   ],
+   "cut_mean": [
+    0.721,
+    0.279
+   ]
+  },
+  "none/last": {
+   "complete_mean": [
+    0.202,
+    0.798
+   ],
+   "cut_mean": [
+    0.752,
+    0.248
+   ]
+  },
+  "none/mean": {
+   "complete_mean": [
+    0.733,
+    0.267
+   ],
+   "cut_mean": [
+    0.772,
+    0.228
+   ]
+  }
+ },
+ "policy": {
+  "speech_complete": [
+   0.002,
+   0.001,
+   0.318,
+   0.047,
+   0.005,
+   0.413,
+   0.004,
+   0.0,
+   0.209
+  ],
+  "speech_cut": [
+   0.004,
+   0.04,
+   0.252,
+   0.02,
+   0.001,
+   0.46,
+   0.059,
+   0.086,
+   0.077
+  ],
+  "silence": [
+   0.002,
+   0.003,
+   0.001,
+   0.964,
+   0.023,
+   0.0,
+   0.007,
+   0.0,
+   0.0
+  ]
+ },
+ "ms_per_2s_window": 38.4
+}
